@@ -1,0 +1,33 @@
+#projects {
+  width: 100%;
+  height: auto;
+  padding: 0 24px;
+  margin-bottom: 20px;
+}
+#projects h3 {
+  height: auto;
+  font-size: 3.6rem;
+}
+#projects .projects-cards-container {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+  justify-items: center;
+  margin-top: 40px;
+}
+
+@media (min-width: 700px) {
+    #projects .projects-cards-container {
+        grid-template-columns: repeat(2, 1fr);
+        justify-content: center;
+        gap: 24px;
+        margin: 20px auto;
+    }
+}
+@media (min-width: 1000px) {
+    #projects .projects-cards-container {
+        grid-template-columns: repeat(3, 1fr);
+        justify-content: center;
+        gap: 24px;
+    }
+}

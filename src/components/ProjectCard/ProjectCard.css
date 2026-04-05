@@ -1,0 +1,58 @@
+.card-proyecto {
+  position: relative;
+  width: 100%;
+  min-width: 220px;
+  height: auto;
+  border: 1px solid #bdbdbd;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.card-proyecto img {
+  width: 100%;
+  min-height: 280px;
+  object-fit: cover;
+}
+.card-proyecto .card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+  height: auto;
+  min-height: 280px;
+  padding: 20px;
+}
+.card-proyecto .card-body h4 {
+  display: inline-block;
+  font-size: 2.4rem;
+  align-content: center;
+}
+.card-proyecto .card-body p {
+  display: inline-block;
+  font-size: 1.6rem;
+  height: auto;
+  width: 100%;
+}
+.tecnologías-container{
+  margin-bottom: 20px;
+}
+.show-more-button {
+  display: inline-block;
+  position: absolute;
+  bottom: 20px;
+  width: 136px;
+  height: 32px;
+  align-self: center;
+  align-content: center;
+  text-align: center;
+  background-color: #007BFF;
+  border: none;
+  border-radius: 12px;
+  color: white;
+  font-size: 1.6rem;
+  text-decoration: none;
+}
+.show-more-button:hover {
+  cursor: pointer;
+  background-color: #004ea1;
+}
+
