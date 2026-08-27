@@ -1,28 +1,36 @@
+@import "tailwindcss";
 
 * {
-  margin: 0;
-  padding: 0;
   box-sizing: border-box;
-  font-size: 62.5%;
 }
-
 
 html {
   scroll-behavior: smooth;
 }
 
 body {
-  background-color: #FFFFFF;
+  margin: 0;
+  min-height: 100vh;
+  background-color: #ffffff;
   font-family: "Roboto", sans-serif;
+  line-height: 1.5;
 }
 
-main {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding-top: 150px;
-  animation-name: aparecer;
-  animation-duration: 2s;
+#root {
+  min-height: 100vh;
 }
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
 @keyframes aparecer {
   0% {
     transform: translate(0, 50px);
@@ -33,128 +41,24 @@ main {
     opacity: 1;
   }
 }
-.hero {
-  width: 100%;
-  padding: 0 24px;
-  font-size: 8rem;
-}
-.hero .imagen-perfil {
-  max-width: 250px;
-  min-width: 150px;
-  max-height: 250px;
-  min-height: 150px;
-  margin: 0 auto 50px;
-  border-radius: 50%;
-  overflow: hidden;
-}
-.hero .imagen-perfil img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-.hero .hero-body {
-  width: 30rem;
-  height: 30rem;
-  line-height: 40px;
-}
-.hero .hero-body p {
-  margin-bottom: 20px;
-}
-.hero .hero-body .buttons {
-  display: flex;
-  gap: 20px;
-  width: 100%;
-}
-.buttons .white-button {
-  display: inline-block;
-  max-width: 152px;
-  min-width: 120px;
-  font-size: 1.6rem;
-  height: 60px;
-  border-radius: 12px;
-  text-decoration: none;
-  align-content: center;
-  text-align: center;
-  background-color: #FFFFFF;
-  color: #555555;
-  border: 1px solid #555555;
-}
-.white-button:hover {
-  background-color: #555555;
-  color: #FFFFFF;
-}
 
-.buttons .blue-button{
-  display: inline-block;
-  max-width: 152px;
-  min-width: 120px;
-  font-size: 1.6rem;
-  height: 60px;
-  border-radius: 12px;
-  text-decoration: none;
-  align-content: center;
-  text-align: center;
-  background-color: #007BFF;
-  color: #FFFFFF;
-  border: 1px solid #555555;
-}
-.blue-button:hover {
-  cursor: pointer;
-  background-color: #004ea1;
-  color: #FFFFFF;
-}
-
-#tools-technologies{
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  width: 100%;
-  height: auto;
-  padding: 0 24px;
-  margin-bottom: 20px;
-}
-.technologies-container, .tools-section .tools-icons {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 32px;
-}
-
-.tools-section {
-  margin-top: 20px;
-}
-
-
-
-@media (min-width: 700px) {
-  body header {
-    padding: 20px 0;
+@keyframes desplazar {
+  0% {
+    transform: translate(0, -80px);
   }
-  header nav .navbar-list {
-    display: flex;
-  }
-  header nav .menu-hamburguesa-icon {
-    display: none;
-  }
-  header nav .menu-hamburguesa {
-    display: none;
-  }
-  .hero {
-    display: flex;
-    justify-content: center;
-    gap: 80px;
-  }
-  .hero .imagen-perfil {
-    margin: 0;
-  }
-  /* #tools-technologies {
-    padding: 0 160px;
-  } */
-}
-@media (min-width: 1000px) {
-  body header nav {
-    min-width: 1000px;
-    max-width: 1200px;
-    margin: 0 auto;
+  100% {
+    transform: translate(0, 0);
   }
 }
 
+@keyframes movimiento {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
