@@ -6,13 +6,12 @@ import Modal from "../components/Modal/Modal";
 export default function Layout() {
   return (
     <>
-        <Header />
-        <main>
-            <Outlet />
-            
-        </main>
-        <Modal />
-        <Footer />
+      <Header />
+      <main className="mx-auto max-w-6xl px-6 pt-[150px] animate-[aparecer_2s_ease-out]">
+        <Outlet />
+      </main>
+      <Modal />
+      <Footer />
     </>
   )
 }

@@ -1,11 +1,14 @@
-import sytles from "./Technology.module.css"
-
 type TechnologyProps = {
-    technology: string
-}
+  technology: string;
+  className?: string;
+};
 
-export default function Technology({technology} : TechnologyProps) {
+export default function Technology({ technology, className = "" }: TechnologyProps) {
   return (
-    <img src={`icons/${technology}.svg`} alt={`${technology} icon.`} className={sytles.image}/>
-  )
+    <img
+      src={`icons/${technology}.svg`}
+      alt={`${technology} icon.`}
+      className={`h-10 w-10 object-contain transition-transform duration-300 hover:scale-110 ${className}`}
+    />
+  );
 }
