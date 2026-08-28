@@ -1,5 +1,4 @@
 import Technology from "../../components/Technology/Technology"
-import "./Contact.css"
 
 export default function Contact() {
   return (

@@ -5,7 +5,7 @@ import Technology from "../components/Technology/Technology";
 export default function IndexPage() {
   return (
       <>
-        <section className="hero">
+        <section className="bg-white">
               <div className="imagen-perfil">
                   <img src="img/Copia de Abstract Profile Photo Instagram Post.jpg" alt="Foto de perfil de Edgar"/>
               </div>

@@ -1,4 +1,4 @@
-import sytles from "./Technology.module.css"
+
 
 type TechnologyProps = {
     technology: string

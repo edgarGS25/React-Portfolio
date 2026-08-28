@@ -128,28 +128,7 @@ export const projects : Project [] = [
             repository: "https://github.com/edgarGS25/Calculadora_propinas",
             live_demo: "https://calculadora-propinasedgs.netlify.app/" 
         },
-        {
-            id: 4,
-            name: "Weather App",
-            image: "Projects/WeatherApp-mockup.jpg",
-            images: [
-                
-            ],
-            imagesMobile:[
-                
-            ],
-            summary: "My first project with React that can connect to an API.",
-            description: [
-                "This is the first project in which I have put in practice the connection with an API. The app shows the weather in the city that you have written in the form, then you should select the country for it can show you the weather in that city.",
-
-                'I have put in practice how to do a request to the API using Axios with the "async functions". Also, I learned how to type the data that I have received using ZOD, a library that can help me with that. ZOD has a function that can infer the data types, like a string, number, or another.',
-
-                "Then I have learned how to create an environment variable to save the API key in a secure way and then how to upload it in Netlify.",
-            ],
-            technologies: ["React", "TypeScript", "CSS", "Axios"],
-            repository: "https://github.com/edgarGS25/clima-react-typescript",
-            live_demo: "https://clima-ee0e7b.netlify.app/" 
-        },
+        
         {
             id: 5,
             name: "Crypto App",
@@ -197,6 +176,26 @@ export const projects : Project [] = [
             technologies: ["React", "TypeScript", "Taiwind CSS", "React Router", "Axios", "AI"],
             repository: "https://github.com/edgarGS25/bebidas-react-typescript",
             live_demo: "https://drinks-c97a46.netlify.app/" 
+        },
+        {
+            id: 7,
+            name: "Weather App",
+            image: "Projects/WeatherApp-mockup.jpg",
+            images: [
+                
+            ],
+            imagesMobile:[
+                
+            ],
+            summary: "This app shows you the current weather, daily weather and hourly weather, you can change the units, such as Celsius and Fahrenheit",
+            description: [
+                "As a Front-end Developer I implemented connection to two APIs, one for showing suggestions in the searching section, and one for showing the weather, one needs an API key and another is free. This app shows you the current weather, daily weather and hourly weather, you can change the units, such as Celsius and Fahrenheit",
+
+                `I found a challenge when I wanted to make the hourly weather container, the data was separated into 2 arrays, one for the hours and another for the temperatures, and I don't knew how to show both the hour and temperature in the same container but following that one search on the internet I had found the solution. For to use data about two different arrays you can use the parameter index when you use .map().`,
+            ],
+            technologies: ["React", "TypeScript", "TailwindCSS", "APIS"],
+            repository: "https://github.com/edgarGS25/Weather-app",
+            live_demo: "https://weather-app-b5e431.netlify.app/" 
         },
         // {
         //     id: 7,
